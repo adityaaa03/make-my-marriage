@@ -1,0 +1,6 @@
+docs/
+AGENTS.md
+.next/
+out/
+pnpm-lock.yaml
+next-env.d.ts

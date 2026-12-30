@@ -1,0 +1,6 @@
+@import "tailwindcss" source("../");
+
+body {
+  background: #fcf8ef;
+  color: #173f34;
+}

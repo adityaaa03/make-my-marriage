@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules/
+.pnpm-store/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local configuration and credentials
+.env*
+!.env.example
+*.pem
+*.key
+.vercel/
+
+# Logs and OS metadata
+*.log
+.DS_Store
