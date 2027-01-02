@@ -1,6 +1,81 @@
 @import "tailwindcss" source("../");
 
-body {
-  background: #fcf8ef;
-  color: #173f34;
+@theme inline {
+  --font-sans: var(--font-manrope), Arial, sans-serif;
+  --font-display: var(--font-instrument), Georgia, serif;
+}
+
+@theme {
+  --color-forest: #183f35;
+  --color-emerald-deep: #103129;
+  --color-ivory: #faf8f4;
+  --color-sage: #e3ebe5;
+  --color-champagne: #b39768;
+  --color-ink: #222823;
+  --color-muted: #626962;
+  --color-line: #e6e5df;
+  --color-ochre: #86591b;
+  --shadow-preview: 0 24px 64px -16px rgb(24 63 53 / 8%), 0 4px 16px -4px rgb(24 63 53 / 4%);
+  --shadow-phone: 0 20px 48px -12px rgb(24 63 53 / 10%), 0 2px 10px -2px rgb(24 63 53 / 4%);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+  button:enabled {
+    cursor: pointer;
+  }
+}
+
+@utility page-width {
+  @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
+}
+
+@utility section-heading {
+  @apply font-display text-[2.125rem] leading-10 tracking-[-0.015em] text-balance sm:text-[2.75rem] sm:leading-[1.12] lg:text-[3.25rem];
+}
+
+@utility section-copy {
+  @apply text-base leading-[1.625] text-muted lg:text-lg;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-slot="accordion-content"][data-state="open"] {
+    animation: reveal-answer 220ms ease-out;
+  }
+  [data-slot="accordion-content"][data-state="closed"] {
+    animation: collapse-answer 180ms ease-in;
+  }
+}
+
+@keyframes reveal-answer {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+}
+
+@keyframes collapse-answer {
+  from {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+  to {
+    height: 0;
+    opacity: 0;
+  }
 }
