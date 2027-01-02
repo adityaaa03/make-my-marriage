@@ -2,9 +2,9 @@
 
 Make room for the moments that matter.
 
-This Next.js App Router project currently serves a responsive placeholder at
-`/`. The homepage lives in `src/app/(marketing)/page.tsx`. No credentials,
-environment files or external services are needed to run it locally.
+The responsive marketing homepage at `/` lives in `src/app/(marketing)/page.tsx`.
+It runs locally without credentials or environment files. See
+[Project status](docs/PROJECT_STATUS.md) for completed milestones and open items.
 
 ## Local development
 

@@ -108,7 +108,7 @@ Avoid unrelated refactoring and speculative functionality.
 | src/config | Validated application configuration |
 | public | Public static assets |
 | scripts | Migrations, fixtures and maintenance utilities |
-| docs | Project specifications and testing records |
+| docs | Project specifications, project status and testing records |
 
 Create directories incrementally as features require them.
 
@@ -704,6 +704,17 @@ After completing a milestone, summarize:
 ## 23. Documentation and Change Management
 
 Keep implementation consistent with approved documentation.
+
+Read `docs/PROJECT_STATUS.md` before starting a major feature or milestone.
+Update it as part of the same change whenever a major feature or milestone
+is implemented or its status changes.
+
+- Keep current progress and open items accurate.
+- Add one dated history entry per major feature or milestone. Update the
+  existing entry as work progresses and preserve completed history.
+- Summarize what works and distinguish previews from working features.
+  Mark work complete only after verifying the agreed scope.
+- Skip routine edits and minor fixes unless they change the recorded status.
 
 Update relevant documentation when an approved change
 affects requirements, architecture, persistence or API behavior.
